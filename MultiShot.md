@@ -5,4 +5,4 @@
 Rarity: **Epic**  
 Maximum: **1**  
 Items: **Bow**  
-Incompatible with: **ChargeShot**
+Incompatible with: **ChargeShot, Homing**
